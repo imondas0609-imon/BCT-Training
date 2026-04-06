@@ -1,0 +1,51 @@
+{% extends 'website/layout.html' %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+
+<h1>About This Project</h1>
+
+<div style="
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+">
+
+    <div style="
+        background:white;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        width:400px;
+    ">
+
+        <p>
+            This is a Django-based web application developed as part of a project.
+        </p>
+
+        <p>
+            The application allows users to browse products, view details,
+            and submit feedback which is stored in the database.
+        </p>
+
+        <p>
+            It demonstrates key concepts of Django including:
+        </p>
+
+        <ul style="text-align:left;">
+            <li>Models (Database)</li>
+            <li>Views (Logic)</li>
+            <li>Templates (Frontend)</li>
+            <li>Form Handling</li>
+        </ul>
+
+        <hr>
+
+        <p><b>Developed By:</b> Imon Das</p>
+
+    </div>
+
+</div>
+
+{% endblock %}

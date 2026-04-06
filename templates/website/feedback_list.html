@@ -1,0 +1,23 @@
+{% extends 'website/layout.html' %} {% block title %}Feedbacks{% endblock %} {% block content %} <h1>All Feedback</h1>
+
+    <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px;">
+
+        {% for fb in feedbacks %}
+        <div style="
+            background:white;
+            width:250px;
+            padding:15px;
+            border-radius:10px;
+            box-shadow:0 4px 8px rgba(0,0,0,0.2);
+        ">
+            <h3>{{ fb.name }}</h3>
+            <p style="color:gray;">{{ fb.email }}</p>
+            <p>{{ fb.message }}</p>
+        </div>
+        {% empty %}
+        <p>No feedback yet</p>
+        {% endfor %}
+
+    </div>
+
+    {% endblock %}

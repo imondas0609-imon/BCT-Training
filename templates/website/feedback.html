@@ -1,0 +1,49 @@
+{% extends 'website/layout.html' %}
+
+{% block content %}
+
+<h1>Feedback Form</h1>
+
+{% if success %}
+<p style="color:green;">Submitted successfully!</p>
+{% endif %}
+
+<div style="
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+">
+
+    <form method="POST" style="
+        background:white;
+        padding:30px;
+        border-radius:10px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        width:300px;
+    ">
+        {% csrf_token %}
+
+        <input type="text" name="name" placeholder="Name" required
+        style="width:100%; padding:10px; margin-bottom:15px;"><br>
+
+        <input type="email" name="email" placeholder="Email" required
+        style="width:100%; padding:10px; margin-bottom:15px;"><br>
+
+        <textarea name="message" placeholder="Message" required
+        style="width:100%; padding:10px; margin-bottom:15px;"></textarea><br>
+
+        <button type="submit" style="
+            background:#333;
+            color:white;
+            padding:10px;
+            border:none;
+            width:100%;
+            cursor:pointer;
+        ">
+            Submit
+        </button>
+    </form>
+
+</div>
+
+{% endblock %}
